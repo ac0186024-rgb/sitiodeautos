@@ -1,0 +1,165 @@
+
+/* estilos.css - Hoja de estilo externa para todo el sitio */
+
+body {
+    font-family: Arial, Tahoma, sans-serif;
+    background-color: #FFF8DC; /* Fondo crema obligatorio */
+    margin: 0;
+    padding: 10px;
+     
+}
+
+/* Encabezado */
+.cabecera {
+    background-color: #660099;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
+
+.cabecera h1 {
+    font-size: 24px;
+    margin: 0 0 5px 0;
+}
+
+/* Subtítulo */
+.sub-titulo {
+    color: #FFF8DC; 
+    font-family: 'Georgia', serif;
+    font-style: italic; 
+    font-weight: normal;
+    text-align: center;
+    font-size: 16px; 
+    margin-top: 5px;
+}
+
+/* Menú de navegación tradicional */
+.menu-navegacion {
+    background-color: #333333;
+    padding: 10px;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.menu-navegacion a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0 10px;
+    font-weight: bold;
+}
+
+/* Cuadro blanco central */
+.cuerpo-pagina {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #ffffff;
+    padding: 20px;
+    border: 2px solid #000000; /* Barra de estado clásica */
+    
+    /* Quita barras dentro del cuadro blanco */
+    overflow: hidden; 
+}
+
+/* TEXTOS DE TODAS LAS PÁGINAS: Arial, grandes y en negrita automáticamente */
+.cuerpo-pagina p {
+    font-family: Arial, Tahoma, sans-serif; 
+    color: #000000;
+    font-weight: bold; 
+    font-size: 16px; 
+    text-align: center;
+    margin: 10px 0;
+}
+
+/* Tablas tradicionales */
+.tabla-informacion {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+    background-color: #ffffff;
+}
+
+.tabla-informacion th {
+    background-color: #663399;
+    color: #ffffff;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+}
+
+/* Celdas normales y limpias (SIN NEGRITAS) */
+.tabla-informacion td {
+    padding: 10px;
+    text-align: center;
+    color: #000000;
+    font-family: Arial, sans-serif;
+    font-size: 14px; 
+    font-weight: normal !important; 
+}
+
+/* Videos */
+.video-taller {
+    display: block;
+    margin: 15px auto;
+    border: 4px solid #000000;
+    width: 320px;
+    height: 180px;
+}
+
+/* Pie de página */
+.pie-pagina {
+    background-color: #660099;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+    font-size: 12px;
+}
+
+.pie-pagina p {
+    font-family: Arial, sans-serif;
+    font-weight: normal !important;
+    font-size: 12px;
+    color: #ffffff;
+}
+
+/* TÍTULOS AUTOMÁTICOS */
+h2 {
+    text-align: center;
+    font-size: 22px;
+    margin-top: 20px;
+    font-family: 'Arial Black', Gadget, sans-serif; 
+    color: #000000;
+}
+
+/* EFECTOS VISUALES TRADICIONALES PARA LAS DEMÁS PÁGINAS (Inicio, Marcas, etc.) */
+.cuerpo-pagina img {
+    width: 280px; 
+    height: 155px; 
+    border: 4px solid black;
+    cursor: pointer;
+    transition: transform 0.3s ease; 
+}
+
+/* Al pasar el ratón, la foto crece un poco */
+.cuerpo-pagina img:hover {
+    transform: scale(1.12); 
+}
+
+
+/* REGLA EXCLUSIVA PARA LA PÁGINA DE MOTORES (CON ID)       */
+/
+
+/* Ajusta las fotos de los motores para que no se salgan del cuadro blanco */
+#pagina-motores img {
+    width: 120px !important;
+    height: 120px !important;
+    margin: 5px;
+    display: inline-block; 
+    max-width: 100%; /* bloque para que no se rompa el diseño */
+    transition: transform 0.3s ease; 
+}
+
+/* Se inclina de lado al pasar el ratón */
+#pagina-motores img:hover {
+    transform: rotate(-5deg) scale(1.05); 
+}
